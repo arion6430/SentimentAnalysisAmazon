@@ -5,3 +5,4 @@ __pycache__/
 .env
 .kaggle/
 kaggle.json
+CLAUDE.md
